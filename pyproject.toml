@@ -1,0 +1,21 @@
+[project]
+name = "comfyui-google-gemini-flash-image"
+version = "0.1.0"
+description = "ComfyUI custom node for Google Gemini Flash Image generation and editing"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "torch",
+    "pillow",
+    "numpy",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
