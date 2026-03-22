@@ -66,7 +66,7 @@ class GeminiFlashImage:
         return {
             "required": {
                 "model": (MODELS, {
-                    "default": MODELS[0],
+                    "default": MODELS[1],
                     "tooltip": "Gemini model to use. gemini-3.1-flash-image-preview (Nano Banana 2) is the newest with pro-level quality at Flash speed.",
                 }),
                 "prompt": ("STRING", {
